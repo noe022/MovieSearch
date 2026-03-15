@@ -1,0 +1,168 @@
+/* 
+  Movie Search App
+  A simple movie search application using the OMDb API
+
+  @author Noelia Pérez Mojica
+  @version 0.2
+  @date 12/03/2026
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --logo: #8093ff;
+  --logo-second: #ffffff;
+  --background: #212121;
+}
+
+body{
+  font-size: 12px;
+  background-color: var(--background);
+  font-family: "Inter";
+  font-weight: 500;
+  padding-bottom: 5em;
+}
+
+#logo{
+  margin: 3em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#div-search-bar {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  width: 400px;
+}
+
+#search-bar{
+  padding-right: 36px;
+  width: 400px;
+  height: 30px;
+  border: none;
+  border-radius: 1em;
+  box-sizing: border-box;
+  font-family: "Inter";
+  padding-left: 1em;
+}
+
+#search-bar::-webkit-search-cancel-button {
+  display: none;
+}
+
+#div-search-bar svg {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+#posters-grid {
+  margin-top: 4em;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+}
+
+.movie-card img{
+  height: 300px;
+  width: 200px;
+  margin-bottom: 1em;
+}
+
+#posters-grid p{
+  text-align: center;
+  color: var(--logo-second);
+  font-size: 15px;
+}
+
+.movie-card{
+  margin-bottom: 1.5em;
+  width: 200px;
+}
+
+#go-up{
+  display: none;
+  width: 30px;
+  height: 30px;
+  position: fixed;
+  bottom: 2em;
+  right: 1.5em;
+  background-color: #212121;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#move-page-first{
+  margin-top: 3em;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 2em;
+  display: none;
+}
+
+#next-page1, #previous-page1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  height: 35px;
+  width: 125px;
+  border-radius: 0.3em;
+  font-family: "Inter";
+  font-weight: 400;
+}
+
+#move-page{
+  margin-top: 2.5em;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 2em;
+  display: none;
+}
+
+#next-page2, #previous-page2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  height: 35px;
+  width: 125px;
+  border-radius: 0.3em;
+  font-family: "Inter";
+  font-weight: 400;
+}
+
+@media(max-width: 500px) {
+  #div-search-bar {
+    width: 80%;
+  }
+
+  #search-bar {
+    width: 100%;
+  }
+
+  #posters-grid {
+    padding: 0 1em;
+    gap: 0.5em;
+  }
+
+  .movie-card {
+    width: calc(50% - 0.5em);
+  }
+
+  .movie-card img {
+    width: 100%;
+    height: auto;
+  }
+}

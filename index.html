@@ -3,7 +3,7 @@
   A simple movie search application using the OMDb API
 
   @author Noelia Pérez Mojica
-  @version 0.1
+  @version 0.2
   @date 12/03/2026
 -->
 
@@ -13,17 +13,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Movie search</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+  </style>
+  <style>
+  @import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+  </style>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Movie search</h1>
-  <input type="search" id="search-bar">
-  <button id="next-page">Next page</button>
-  <div id="posters-grid">
-    <div id="image"></div>
-    <div id="title"></div>
-    <div id="year"></div>
+  <div id="logo">
+    <img src="Logo Evento Fiesta Neón Llamativo Negro (1)-Photoroom.png" height="80px" alt="">
   </div>
+  <div id="div-search-bar">
+    <input type="search" id="search-bar">
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#363636"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+  </div>
+  <div id="move-page-first">
+    <button id="previous-page1">Previous page</button>
+    <button id="next-page1">Next page</button>
+  </div>
+  <div id="posters-grid"></div>
+  <div id="go-up">
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M440-160v-487L216-423l-56-57 320-320 320 320-56 57-224-224v487h-80Z"/></svg>
+  </div>
+  <div id="move-page">
+    <button id="previous-page2">Previous page</button>
+    <button id="next-page2">Next page</button>
+  </div>  
   <script src="script.js"></script>
 </body>
 </html>
