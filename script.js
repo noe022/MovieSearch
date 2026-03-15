@@ -21,7 +21,7 @@ const prevPage2 = document.querySelector("#previous-page2");
 const goUp = document.querySelector("#go-up");
 const logo = document.querySelector("#logo")
 
-const apiUrl = 'http://www.omdbapi.com/?apikey=6bd83bfe&'
+const apiUrl = 'https://www.omdbapi.com/?apikey=6bd83bfe&'
 
 let pageNumber = 1;
 let actualSearch = '';
