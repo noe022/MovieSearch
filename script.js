@@ -19,6 +19,7 @@ const movePage = document.querySelector("#move-page");
 const nextPage2 = document.querySelector("#next-page2");
 const prevPage2 = document.querySelector("#previous-page2");
 const goUp = document.querySelector("#go-up");
+const logo = document.querySelector("#logo")
 
 const apiUrl = 'http://www.omdbapi.com/?apikey=6bd83bfe&'
 
@@ -96,4 +97,8 @@ prevPage2.addEventListener('click', function() {
 
 goUp.addEventListener('click', function() {
   window.scrollTo(0,0);
+});
+
+logo.addEventListener('click', function(){
+  location.reload();
 });
